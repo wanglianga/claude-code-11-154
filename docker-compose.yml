@@ -1,0 +1,8 @@
+services:
+  raster-lab:
+    build: .
+    image: cpu-raster-lab:latest
+    container_name: cpu-raster-lab
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

@@ -1,0 +1,26 @@
+{
+  "name": "cpu-raster-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "三维光栅实验台：纯 CPU（TypeScript）裁剪/光栅化管线，React 编排控件，Canvas ImageData 承载画面，IndexedDB 持久化",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}
